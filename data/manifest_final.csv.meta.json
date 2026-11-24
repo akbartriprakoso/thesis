@@ -1,0 +1,48 @@
+{
+  "manifest_sha256": "12c4c7fad9ba34c15e8465a9104a970ed50a6183440ba683d2952f91cf1c26b1",
+  "seed": 42,
+  "ratios": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "eligible_image_count": 1583,
+  "excluded_image_count": 0,
+  "split_counts": {
+    "validation": 252,
+    "train": 1119,
+    "test": 212
+  },
+  "split_by_label": {
+    "diseased": {
+      "validation": 150,
+      "train": 641,
+      "test": 108
+    },
+    "healthy": {
+      "train": 478,
+      "validation": 102,
+      "test": 104
+    }
+  },
+  "group_assignments": {
+    "diseased::karton 4 (75)": "validation",
+    "diseased::karton1 (81)": "train",
+    "diseased::karton10 (80)": "train",
+    "diseased::karton2 (75)": "validation",
+    "diseased::karton3(96)": "train",
+    "diseased::karton5 (92)": "train",
+    "diseased::karton6 (100)": "train",
+    "diseased::karton7 (108)": "test",
+    "diseased::karton8 (106)": "train",
+    "diseased::karton9 (86)": "train",
+    "healthy::Karton 11 (75 Daun)": "train",
+    "healthy::Karton 12 (75 Daun)": "train",
+    "healthy::Karton 13 (80 Daun)": "train",
+    "healthy::Karton 14 (102 Daun)": "validation",
+    "healthy::Karton 15 (104 Daun)": "test",
+    "healthy::Karton 16 (86 Daun)": "train",
+    "healthy::Karton 17 (87 Daun)": "train",
+    "healthy::Karton 18 (75 Daun)": "train"
+  }
+}

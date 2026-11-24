@@ -1,0 +1,4 @@
+candidate_pair_id,image_a_id,image_b_id,relative_path_a,relative_path_b,label_a,label_b,hamming_distance,sha256_equal,same_source_group,same_photo_group,review_status,recommended_action
+near_00001,img_01131,img_01175,Daun sehat (684)/Karton 14 (102 Daun)/1713412858398 B.jpg,Daun sehat (684)/Karton 14 (102 Daun)/IMG_20240418_120001_987 C.jpg,healthy,healthy,4,false,true,false,pending,visual_review
+near_00002,img_01135,img_01179,Daun sehat (684)/Karton 14 (102 Daun)/1713412858398 F.jpg,Daun sehat (684)/Karton 14 (102 Daun)/IMG_20240418_120001_987 G.jpg,healthy,healthy,6,false,true,false,pending,visual_review
+near_00003,img_01526,img_01527,Daun sehat (684)/Karton 18 (75 Daun)/IMG_20240418_124837_200 C.jpg,Daun sehat (684)/Karton 18 (75 Daun)/IMG_20240418_124837_200 D.jpg,healthy,healthy,4,false,true,true,pending,visual_review

@@ -1,0 +1,11 @@
+{
+  "input_root": "C:\\Project\\thesis\\data\\extracted\\Image Dataset of Oil Palm Leaf Diseases",
+  "source_archive": "C:\\Project\\thesis\\data\\raw\\cp65skff89_v1.zip",
+  "source_archive_sha256": "60255f274e1a6663fec698599cb580b2c6ef4186d9f0a68a5085ef0d7b6e806b",
+  "source_doi": "10.17632/cp65skff89.1",
+  "source_url": "https://data.mendeley.com/datasets/cp65skff89/1",
+  "license": "CC BY 4.0",
+  "valid_image_count": 1583,
+  "total_file_count": 1583,
+  "near_threshold": 6
+}

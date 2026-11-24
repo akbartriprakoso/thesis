@@ -1,0 +1,7 @@
+ImageHash>=4.3,<5
+Pillow>=11.3,<13
+PyYAML>=6,<7
+matplotlib>=3.10,<4
+python-docx>=1.2,<2
+tensorflow-cpu>=2.20,<2.21; python_version < "3.14" and sys_platform == "win32"
+tensorflow>=2.20,<2.21; python_version < "3.14" and sys_platform != "win32"

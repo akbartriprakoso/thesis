@@ -1,0 +1,90 @@
+defaults:
+  seed: 42
+  batch_size: 16
+  dropout_rate: 0.3
+  max_epochs: 30
+  early_stopping_patience: 5
+  feature_extraction_learning_rate: 0.001
+  fine_tuning_learning_rate: 0.00001
+  optimizer: adam
+  class_order:
+    - healthy
+    - diseased
+  monitor: val_macro_f1
+  monitor_mode: max
+  augmentation:
+    horizontal_flip: 0.5
+    rotation_factor: 0.0416666667
+    zoom_height_factor: 0.1
+    zoom_width_factor: 0.1
+    brightness_factor: 0.15
+
+backbones:
+  EfficientNetB0:
+    family: efficientnet
+    input_size: 224
+    unfreeze_from_layer: block7a_expand_conv
+  EfficientNetB2:
+    family: efficientnet
+    input_size: 260
+    unfreeze_from_layer: block7a_expand_conv
+  MobileNetV2:
+    family: mobilenet
+    input_size: 224
+    unfreeze_from_layer: block_16_expand
+
+experiments:
+  E01:
+    backbone: EfficientNetB0
+    strategy: feature_extraction
+    weighted_loss: false
+  E02:
+    backbone: EfficientNetB0
+    strategy: feature_extraction
+    weighted_loss: true
+  E03:
+    backbone: EfficientNetB0
+    strategy: fine_tuning
+    weighted_loss: false
+    base_experiment: E01
+  E04:
+    backbone: EfficientNetB0
+    strategy: fine_tuning
+    weighted_loss: true
+    base_experiment: E02
+  E05:
+    backbone: EfficientNetB2
+    strategy: feature_extraction
+    weighted_loss: false
+  E06:
+    backbone: EfficientNetB2
+    strategy: feature_extraction
+    weighted_loss: true
+  E07:
+    backbone: EfficientNetB2
+    strategy: fine_tuning
+    weighted_loss: false
+    base_experiment: E05
+  E08:
+    backbone: EfficientNetB2
+    strategy: fine_tuning
+    weighted_loss: true
+    base_experiment: E06
+  M01:
+    backbone: MobileNetV2
+    strategy: feature_extraction
+    weighted_loss: false
+  M02:
+    backbone: MobileNetV2
+    strategy: feature_extraction
+    weighted_loss: true
+  M03:
+    backbone: MobileNetV2
+    strategy: fine_tuning
+    weighted_loss: false
+    base_experiment: M01
+  M04:
+    backbone: MobileNetV2
+    strategy: fine_tuning
+    weighted_loss: true
+    base_experiment: M02

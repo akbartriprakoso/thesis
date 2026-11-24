@@ -1,0 +1,12 @@
+manifest: data/manifest_final.csv
+dataset_root: data/extracted/Image Dataset of Oil Palm Leaf Diseases
+labels:
+  - healthy
+  - diseased
+split_column: split
+label_column: label
+path_column: relative_path
+group_column: source_group_id
+batch_size: 16
+shuffle_seed: 42
+cache: false
