@@ -1,0 +1,8 @@
+{
+  "name": "proposal-tesis",
+  "private": true,
+  "description": "Menyusun file Word proposal tesis",
+  "dependencies": {
+    "docx": "9.7.1"
+  }
+}
