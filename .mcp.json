@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "mendeley": {
+      "type": "stdio",
+      "command": "C:/Project/thesis/.venv/Scripts/mendeley-mcp.exe",
+      "args": []
+    }
+  }
+}
